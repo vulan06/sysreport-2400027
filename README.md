@@ -1,4 +1,4 @@
-# Sysreport - Công cụ báo cáo hệ thống Linux
+# Sysreport - Công cụ giám sát hệ thống và mạng Linux
 Công cụ dòng lệnh giúp thu thập thông tin phần cứng, tiến trình và người dùng trên hệ thống Linux.
 
 ## Cài đặt
