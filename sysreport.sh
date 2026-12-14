@@ -43,3 +43,4 @@ fi
 echo -e "\n[6] THONG TIN MANG & CONG LANG NGHE:" >> "$OUTPUT_FILE"
 ip -br addr >> "$OUTPUT_FILE"
 ss -tuln >> "$OUTPUT_FILE"
+# Kiem tra nhiet do CPU (neu co)
